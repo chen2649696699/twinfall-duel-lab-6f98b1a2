@@ -1,0 +1,16 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M5
+
+tick=12 image=start
+tick=60 image=thrust
+tick=126 image=drill
+tick=240 image=win
+tick=274 image=before
+tick=310 image=draw
+tick=362 image=lab
+tick=384 image=manual
+tick=406 image=lab-whiff
+tick=418 image=lab-draw
+tick=480 image=overshoot
+tick=516 image=close
+visitor captures=12

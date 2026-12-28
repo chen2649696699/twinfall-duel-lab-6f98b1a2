@@ -1,0 +1,221 @@
+{
+  "tick_rate": 60,
+  "base": [
+    1600,
+    900
+  ],
+  "events": [
+    {
+      "physics_tick": 16,
+      "key": "D",
+      "down": true
+    },
+    {
+      "physics_tick": 28,
+      "key": "D",
+      "down": false
+    },
+    {
+      "physics_tick": 35,
+      "key": "K",
+      "down": true
+    },
+    {
+      "physics_tick": 38,
+      "key": "K",
+      "down": false
+    },
+    {
+      "physics_tick": 68,
+      "key": "D",
+      "down": true
+    },
+    {
+      "physics_tick": 80,
+      "key": "D",
+      "down": false
+    },
+    {
+      "physics_tick": 84,
+      "key": "J",
+      "down": true
+    },
+    {
+      "physics_tick": 87,
+      "key": "J",
+      "down": false
+    },
+    {
+      "physics_tick": 142,
+      "key": "ENTER",
+      "down": true
+    },
+    {
+      "physics_tick": 143,
+      "key": "D",
+      "down": true
+    },
+    {
+      "physics_tick": 171,
+      "key": "D",
+      "down": false
+    },
+    {
+      "physics_tick": 174,
+      "key": "J",
+      "down": true
+    },
+    {
+      "physics_tick": 177,
+      "key": "J",
+      "down": false
+    },
+    {
+      "physics_tick": 194,
+      "key": "J",
+      "down": true
+    },
+    {
+      "physics_tick": 197,
+      "key": "J",
+      "down": false
+    },
+    {
+      "physics_tick": 214,
+      "key": "J",
+      "down": true
+    },
+    {
+      "physics_tick": 217,
+      "key": "J",
+      "down": false
+    },
+    {
+      "physics_tick": 250,
+      "key": "3",
+      "down": true
+    },
+    {
+      "physics_tick": 258,
+      "key": "B",
+      "down": true
+    },
+    {
+      "physics_tick": 260,
+      "key": "B",
+      "down": false
+    },
+    {
+      "physics_tick": 281,
+      "key": "N",
+      "down": true
+    },
+    {
+      "physics_tick": 318,
+      "key": "R",
+      "down": true
+    },
+    {
+      "physics_tick": 332,
+      "key": "4",
+      "down": true
+    },
+    {
+      "physics_tick": 338,
+      "press": "left",
+      "viewport": [
+        1234,
+        282
+      ]
+    },
+    {
+      "physics_tick": 344,
+      "press": "left",
+      "viewport": [
+        1234,
+        282
+      ]
+    },
+    {
+      "physics_tick": 350,
+      "press": "left",
+      "viewport": [
+        1234,
+        282
+      ]
+    },
+    {
+      "physics_tick": 375,
+      "key": "F1",
+      "down": true
+    },
+    {
+      "physics_tick": 396,
+      "key": "ESCAPE",
+      "down": true
+    },
+    {
+      "physics_tick": 402,
+      "press": "left",
+      "viewport": [
+        1234,
+        282
+      ]
+    },
+    {
+      "physics_tick": 408,
+      "press": "left",
+      "viewport": [
+        1234,
+        282
+      ]
+    },
+    {
+      "physics_tick": 414,
+      "press": "left",
+      "viewport": [
+        1234,
+        282
+      ]
+    },
+    {
+      "physics_tick": 430,
+      "key": "1",
+      "down": true
+    },
+    {
+      "physics_tick": 438,
+      "key": "D",
+      "down": true
+    },
+    {
+      "physics_tick": 478,
+      "key": "D",
+      "down": false
+    },
+    {
+      "physics_tick": 490,
+      "key": "K",
+      "down": true
+    },
+    {
+      "physics_tick": 492,
+      "key": "K",
+      "down": false
+    }
+  ],
+  "frames": {
+    "12": "start",
+    "60": "thrust",
+    "126": "drill",
+    "240": "win",
+    "274": "before",
+    "310": "draw",
+    "362": "lab",
+    "384": "manual",
+    "406": "lab-whiff",
+    "418": "lab-draw",
+    "480": "overshoot",
+    "516": "close"
+  }
+}

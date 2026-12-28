@@ -1,0 +1,41 @@
+Package OK   starter + final + requirements + environment   R1-T1 ... R6-T6 = 100
+Godot 4.5.1.stable.official.f62fdbde1
+import and start starter OK
+import and start final OK
+starter gap=2 command=1 actors unchanged=true events=0 fixed step unchanged=true checkpoint empty=true
+range=24 trade=4/2:4/2   draw=0/2:0/2   guard=7/1   late=4/2
+matrix=6912 trades=56 draws=4 late=160
+round trips=28 resumed frames=168 active checkpoints=4
+held input snapshots=24 replay steps=192 simultaneous keys=OK
+review cases=trail, dummy, direct guard
+opponent moves=true defends=true attacks=2 idle result=loss frame=89
+modal resume runs=12 modifiers=3 invalid snapshots=11 help routes=16
+held again focus D command=0
+held again focus L command=0
+held again menu D command=0
+held again menu L command=0
+held again pause D command=0
+held again pause L command=0
+parry and stun 2 admitted=false
+parry and skill 2 admitted=false
+tutorial=clear  schedule=30/60/120 duel=win  node orders=2  breakpoint=3
+T1 PASS
+T2 PASS
+T3 PASS
+T4 PASS
+T5 PASS
+T6 PASS
+combat errors=0
+Python T4 6912/6912 match, trades=56 draws=4 late=160 order_fault=12
+Python T5 4 boundary checkpoints, T6 30/30 sampled frames, result win at 21
+Archived replay matches the complete run
+correctly rejected trace -> R3/T3
+correctly rejected unlisted move table -> final/code/edge.gd
+correctly rejected forged art -> digest
+correctly rejected no engine notice -> Godot-LICENSE
+correctly rejected priority -> T2
+correctly rejected blindspot -> T1
+correctly rejected recover -> T3
+correctly rejected phase -> T5
+negative controls 8/8
+PASS
