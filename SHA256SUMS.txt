@@ -1,0 +1,2 @@
+cc23b435b0291d1860858eab1ff9959681dbc5bd61d6ccd7621edcde3083eab6  Twinfall-Evaluation-1.0.2.zip
+3b48afc426ab02bc021260229c8ea19dae38ebe2dc7759fbddb5b3700e3829ca  Twinfall-Starter-1.0.2.zip
