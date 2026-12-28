@@ -1,0 +1,25 @@
+config_version=5
+
+[application]
+config/name="Twinfall | 学员起始工程"
+config/version="1.0.2"
+run/main_scene="res://scenes/hall.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+
+[display]
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/vsync/vsync_mode=1
+
+[physics]
+common/physics_ticks_per_second=60
+common/max_physics_steps_per_frame=12
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.064, 0.084, 0.096, 1)
