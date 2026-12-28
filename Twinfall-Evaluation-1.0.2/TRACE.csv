@@ -1,0 +1,7 @@
+requirement,test,points,operation,expected,actual,evidence,implementation
+R1,T1,15,左右镜像与两招六种格距,24项格距正确,24项格距正确,proof/replay.txt|proof/frames/frame-lab.png,final/code/edge.gd
+R2,T2,20,两组生命同帧近斩并调换节点,双方4血硬直2或同时0血硬直2,双方4血硬直2或同时0血硬直2,proof/replay.txt|proof/frames/frame-draw.png,final/code/edge.gd|final/tests/replay.gd
+R3,T3,15,自由格挡及晚挡后尝试反击,7血硬直1后禁招和4血硬直2,7血硬直1后禁招和4血硬直2,proof/replay.txt|proof/frames/frame-lab.png,final/code/round.gd
+R4,T4,20,全量独立逐行对照,6912组互击56双倒4晚挡160,6912组互击56双倒4晚挡160,proof/replay.txt|proof/results.json,final/tests/replay.gd|tests/oracle.py
+R5,T5,15,四相位存读与命中前单步,28份进度和24份带按键快照共360步一致且无重复扣血,28份进度和24份带按键快照共360步一致且无重复扣血,proof/replay.txt|proof/frames/frame-before.png,final/code/tempo.gd
+R6,T6,15,教学胜局平局重赛和多帧率,30与60与120一致且重赛复位,30与60与120一致且重赛复位,proof/replay.txt|proof/input.json|proof/frames/frame-drill.png|proof/frames/frame-win.png|proof/frames/frame-draw.png|proof/frames/frame-overshoot.png|proof/frames/frame-close.png|proof/frames/frame-lab-draw.png|proof/frames/frame-lab-whiff.png,final/code/hall.gd|tests/visitor.gd

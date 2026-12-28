@@ -1,0 +1,62 @@
+path,kind,creator,source,version,license,notice,sha256
+AGENT_PLAY.md,试玩及评分,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,9cfe27ed265d7cb08bb6d78246b774622859f9293d142edd0f334683887395a9
+ENVIRONMENT.md,题包文档,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,9c63ce8db8b470b1b06ae9a9fa93b29641be0931f95feea120ba1531bfc98bcb
+LICENSES/CPython-LICENSE.txt,解释器许可及告知,Python Software Foundation et al.,https://docs.python.org/3.12/license.html (CPython stdlib LICENSE.txt),3.12.16,PSF-and-notices,LICENSES/CPython-LICENSE.txt,3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf
+LICENSES/Godot-COPYRIGHT.txt,上游告知,Godot Engine contributors and listed owners,https://github.com/godotengine/godot/blob/4.5.1-stable/COPYRIGHT.txt,4.5.1-stable,Godot-third-party,LICENSES/Godot-COPYRIGHT.txt,2039020f520ebd55592070ede2ef38dfbc28a6550140008da004143872789e5d
+LICENSES/Godot-LICENSE.txt,引擎许可,Godot Engine contributors,https://github.com/godotengine/godot/blob/4.5.1-stable/LICENSE.txt,4.5.1-stable,MIT,LICENSES/Godot-LICENSE.txt,b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80
+LICENSES/ORIGINAL.md,原创许可,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,a5e7df262455f1e157e3d8d2bcc28d86b00b9b08e67f2dda23e1584a9b7c5f67
+README.md,题包文档,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,9d37365256bad50cabd0ab8aa5ed837f12a3ddb7e36f3d7c9d86601ea931a098
+REQUIREMENTS.md,原始需求,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,19927a52aaafe9e3319fe8f73941030afcfbf70708816c65cf3bd340a61ddd54
+TRACE.csv,验收映射,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,4485f7e306a345b27040b2bc4da867ac1175d4674616414cef9852db5300c982
+check.py,冷启动与反例执行,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,38e4b97b52848e4b74a08964d267cd07552a67e5d25e202ac3f22b616a6f0ad8
+design/DEVELOPMENT.md,题包文档,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,08372d7e0de29be2ad28a902b2e56ee3384e04c7755d45d32f241eeb253cead8
+design/ITERATIONS.md,题包文档,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,bad6c626aefcdfb7a060891b3f7c381b38891cb0581ec36432a34f566997bc15
+final/art/courtyard.gd,原创山馆场景绘制,Twinfall project team,本题自制的参考工程美术与界面,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,f0de40ac93058c858587b755be7a796db037243acddf6386840ddf2466207ed7
+final/art/drift.gd,动态落叶与木屑,Twinfall project team,本题自制的参考工程美术与界面,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,927b2b9faa129629febd121ca3904048e9e44299e8d1092d1c19d8c7bf2aeded
+final/art/foley.gd,木击等程序音效,Twinfall project team,本题自制的参考工程美术与界面,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,b907a8545cee3af2a5f150155ccb7851b5a54657d31f79af39443a60a2fd28ee
+final/art/pigment.gd,图形与字形适配,Twinfall project team,本题自制的参考工程美术与界面,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,7d4deb6d6ab35488fc8a794938550f60cfcc1e5822e15bba3b659ddfa6455cf0
+final/art/slate.gd,界面及判定框,Twinfall project team,本题自制的参考工程美术与界面,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,9ede12db4ac53dcbf725a8bfb0d57a727636d77263a65e54b3b65f501d6aa2da
+final/art/swordsman.gd,原创双人姿势与木刀绘制,Twinfall project team,本题自制的参考工程美术与界面,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,d216e752c088d104aacda18a92aa0392e757a6adfa92eedae507e0dbf0b007a8
+final/code/edge.gd,招式帧表与对称判定,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,3ab0ea7a717c3f309589446016aabdc0921f42709dece4ed0fe2ab80234ff92c
+final/code/hall.gd,游戏入口与指令,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,895f6dde79874bbe9560de6eeb5f3682acf222bdb0da211efdad422c460fd3a3
+final/code/round.gd,对练及教学规则,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,6b784e1cd4c579220ba7cb9b4c80144213af716f0badcea1e672b5de9ce4816e
+final/code/tempo.gd,输入采样与存档,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,2344960a44b593403f7ba5521848baa508dbc8bd76d827d1d8ca88bace6ab99c
+final/project.godot,工程设置,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,0d9527d24a52dbd73eb40e183349b364b8cb7460e393d5076e3fd890b77c8108
+final/scenes/hall.tscn,启动场景,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,9f44b32a552290018d23113a60aaf764c2acf43819e29dbef460194d57365fe9
+final/tests/replay.gd,引擎测试与输入,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,a8620c53dfb8324617a2b9db18e6a807962188e9355d3c9c4936622fd92d85b3
+proof/RUNS.md,题包文档,Twinfall project team,参考工程离线运行及复验记录,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,5b2ae1e9da7d91d160a0b7174f2e28a849833006953ba22a7d837dcb4457929d
+proof/checks.txt,原始运行记录,Twinfall project team,参考工程离线运行及复验记录,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,45060bd2ef73d5d0042cc2e432f57b3b6d9713561de11fcde756a4aaab06d808
+proof/fps-120.txt,原始运行记录,Twinfall project team,参考工程离线运行及复验记录,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,a22b0d8242e44f1c36735049fbb52108acd096e249c602ea785d8240df3ac0aa
+proof/fps-30.txt,原始运行记录,Twinfall project team,参考工程离线运行及复验记录,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,a22b0d8242e44f1c36735049fbb52108acd096e249c602ea785d8240df3ac0aa
+proof/fps-60.txt,原始运行记录,Twinfall project team,参考工程离线运行及复验记录,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,a22b0d8242e44f1c36735049fbb52108acd096e249c602ea785d8240df3ac0aa
+proof/fps-en.txt,原始运行记录,Twinfall project team,参考工程离线运行及复验记录,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,a22b0d8242e44f1c36735049fbb52108acd096e249c602ea785d8240df3ac0aa
+proof/frames/frame-before.png,实机运行画面,Twinfall project team,Godot 4.5.1 本题画面，经 tests/visitor.gd 采集,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,cd47d6b20b3ac0b857946d3d4b745be388553a02d74c6857c83050c34c661653
+proof/frames/frame-close.png,实机运行画面,Twinfall project team,Godot 4.5.1 本题画面，经 tests/visitor.gd 采集,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,d72c0e6796a781217f8d3be0a6c9be35ced69ae52e3ecb50cbc373e66754cd27
+proof/frames/frame-draw.png,实机运行画面,Twinfall project team,Godot 4.5.1 本题画面，经 tests/visitor.gd 采集,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,7ef233ced963314d99306fbff1283d253b03e1613f7fa9ff627157e8c0ffd59c
+proof/frames/frame-drill.png,实机运行画面,Twinfall project team,Godot 4.5.1 本题画面，经 tests/visitor.gd 采集,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,22aa14eb3c6b23fc280874c1922a3a6914bf582da7cdc39283e4291073d9bae7
+proof/frames/frame-en.png,实机运行画面,Twinfall project team,Godot 4.5.1 本题画面，经 tests/visitor.gd 采集,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,4e2f0dc6f8675b62b5aa5aeea187ed3480f4fe7afd5d6a39f2541833d7301900
+proof/frames/frame-lab-draw.png,实机运行画面,Twinfall project team,Godot 4.5.1 本题画面，经 tests/visitor.gd 采集,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,9a186c5373ddecf3079352d92b552f137a9c1c4d36c93ae7d5af71dc31acb7c7
+proof/frames/frame-lab-whiff.png,实机运行画面,Twinfall project team,Godot 4.5.1 本题画面，经 tests/visitor.gd 采集,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,b239b5e180b1f79272db67f6c472148df1ebd341879322eb1d013d4cc3163677
+proof/frames/frame-lab.png,实机运行画面,Twinfall project team,Godot 4.5.1 本题画面，经 tests/visitor.gd 采集,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,a74df65608a88c4d14e28fcacc27696911fdda21c1d6e1142550dd6ec6b9f33b
+proof/frames/frame-manual.png,实机运行画面,Twinfall project team,Godot 4.5.1 本题画面，经 tests/visitor.gd 采集,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,9508f6b7c7e85a66c34eddda1c4c59743405da02c06fa8a93e258a50032c84d3
+proof/frames/frame-overshoot.png,实机运行画面,Twinfall project team,Godot 4.5.1 本题画面，经 tests/visitor.gd 采集,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,c79dafba8f41f49f9885ac2718b8df40ceff8f61327e686ccc8cc233b8c6dfcb
+proof/frames/frame-start.png,实机运行画面,Twinfall project team,Godot 4.5.1 本题画面，经 tests/visitor.gd 采集,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,61a35fc77a1a336b9871ef7fdb2c68454ce4a0e83e4d72a589a4ddd5147d0fc0
+proof/frames/frame-thrust.png,实机运行画面,Twinfall project team,Godot 4.5.1 本题画面，经 tests/visitor.gd 采集,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,2bcdfd70c720a7e53c6a35187e55327587e074328021e2f0c5b43bef6a55fdaa
+proof/frames/frame-win.png,实机运行画面,Twinfall project team,Godot 4.5.1 本题画面，经 tests/visitor.gd 采集,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,95cab7647a3338f828a70d5e231eec69096e53e04c8e1cdf6fd0326de2db410d
+proof/input.json,合成输入记录,Twinfall project team,参考工程离线运行及复验记录,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,7876a53b8d997a8b2693be27ccc31b2899b498ba87e8daa4b622df264e66b71a
+proof/replay.txt,原始运行记录,Twinfall project team,参考工程离线运行及复验记录,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,3282d94ebc56ddb779a0e0e1941f5cc929a564c671e61a080a75df3060e9ce48
+proof/results.json,引擎逐例原始结果,Twinfall project team,参考工程离线运行及复验记录,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,731234d6e13d9bc99e26e49a7b47ac026a3b25d4ac7b7d02e20d669e6c61ceda
+starter/art/courtyard.gd,原创山馆场景绘制,Twinfall project team,本题自制的起始工程美术与音效,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,f0de40ac93058c858587b755be7a796db037243acddf6386840ddf2466207ed7
+starter/art/drift.gd,动态落叶与木屑,Twinfall project team,本题自制的起始工程美术与音效,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,927b2b9faa129629febd121ca3904048e9e44299e8d1092d1c19d8c7bf2aeded
+starter/art/foley.gd,木击等程序音效,Twinfall project team,本题自制的起始工程美术与音效,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,b907a8545cee3af2a5f150155ccb7851b5a54657d31f79af39443a60a2fd28ee
+starter/art/pigment.gd,图形与字形适配,Twinfall project team,本题自制的起始工程美术与音效,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,8b73b60061148d15cbd4d4475f380d2aa4e016319fb975144558e959b6b2758f
+starter/art/swordsman.gd,原创双人姿势与木刀绘制,Twinfall project team,本题自制的起始工程美术与音效,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,d216e752c088d104aacda18a92aa0392e757a6adfa92eedae507e0dbf0b007a8
+starter/code/exercise.gd,练习接口,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,51b7a4d911cdc927366c5d005bfe8062f2a0546d57e53db9bed0189299a4c3d5
+starter/code/hall.gd,游戏入口与指令,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,ccb3c8786fa9a91eb6a83c27773ad00afabea03d24d05130f3de88bff2dc2531
+starter/project.godot,工程设置,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,b70495f0e597d34bc9ca1974cc7334c49551064f9da496335aa68340eaa9127b
+starter/scenes/hall.tscn,启动场景,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,9f44b32a552290018d23113a60aaf764c2acf43819e29dbef460194d57365fe9
+tests/oracle.py,独立整数裁判,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,de6236360d5c3bcc6d420656accf2ed36c3289656da98e3bbee73eadb675bfba
+tests/starting_point.gd,起始工程空白接口核验,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,a7f239a9c428fb6a9ef7030b523a9e1d94e447038addcad85a7826d1d3bb3a56
+tests/validate.py,结构与评分核验,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,f448252834310c5ff769ec321e3fdd0c9fba2af6747afc9dba63cd438637afcf
+tests/visitor.gd,黑箱试玩输入,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,53ccb979ab08c852292375a6e92145fde0a4d4ad94a1abee1773da8d68b588c4
+verify_sources.py,来源审计,Twinfall project team,本题原创,1.0.2,Twinfall-original,LICENSES/ORIGINAL.md,74c903ff6d98a401552bdb0c4f8f7913a486780654a27e39d8c7d068cb3dce29
